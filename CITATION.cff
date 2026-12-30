@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: If you use these data or this code, please cite them as below.
+type: dataset
+title: 186 meteors in the public spectra of the Dark Energy Spectroscopic Instrument (DESI DR1)
+authors:
+  - family-names: Adkisson
+    given-names: Matthew
+version: "1.0"
+date-released: "2026-12-30"
+doi: 10.5281/zenodo.25800165
+license-url: https://github.com/matthewadkisson/desi-meteors/blob/main/LICENSE
+repository-code: https://github.com/matthewadkisson/desi-meteors

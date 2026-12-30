@@ -1,6 +1,7 @@
 # Meteors in DESI
 
 [![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25800165.svg)](https://doi.org/10.5281/zenodo.25800165)
 
 **186 meteors found in the public spectra of the Dark Energy Spectroscopic Instrument (DESI), Data Release 1, with a tool to check each one yourself.**
 
@@ -69,6 +70,12 @@ We found no earlier list of meteors in DESI, and no earlier measurement of the r
 | `check_meteor.py` | Check a meteor against DESI's public files |
 | `desi_meteors.py` | The detection method |
 | `width_ratio.py` | Repeats the width test |
+
+## How to cite
+
+> Adkisson, M. (2026). *186 meteors in the public spectra of the Dark Energy Spectroscopic Instrument (DESI DR1)*. Zenodo. https://doi.org/10.5281/zenodo.25800165
+
+This DOI always leads to the newest version. Version 1.0 is [10.5281/zenodo.25800166](https://doi.org/10.5281/zenodo.25800166).
 
 ## Status
 
